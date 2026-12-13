@@ -1,6 +1,32 @@
 {
-  "generated_at": "2026-12-13T05:55:52+09:00",
+  "generated_at": "2026-12-13T19:06:19+09:00",
   "date": "2026-12-13",
-  "count": 0,
-  "items": []
+  "count": 1,
+  "items": [
+    {
+      "bidNtceNo": "R26BK01900435",
+      "bidNtceOrd": "000",
+      "bidNtceNm": "가락한신아파트 증축형리모델링 1차 안전진단 용역",
+      "ntceInsttNm": "서울특별시 송파구",
+      "ntceInsttCd": "3230000",
+      "dminsttNm": "서울특별시 송파구",
+      "dminsttCd": "3230000",
+      "bidMethdNm": "직찰",
+      "cntrctCnclsMthdNm": "일반경쟁",
+      "ntceKindNm": "등록공고",
+      "bsnsDivNm": "",
+      "srvceDivNm": "기술용역",
+      "ppswGnrlSrvceYn": "N",
+      "bidNtceDt": "2026-12-13 15:20:32",
+      "bidBeginDt": "",
+      "bidClseDt": "",
+      "opengDt": "2026-12-28 18:00:00",
+      "asignBdgtAmt": "266310000",
+      "presmptPrce": "242100000",
+      "bidNtceDtlUrl": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01900435&bidPbancOrd=000",
+      "ntceInsttOfclNm": "김영아",
+      "ntceInsttOfclTelNo": "02-2147-2483",
+      "sucsfbidMthdNm": "제한적최저가(낙찰하한율)-제한적최저가(낙찰하한율)"
+    }
+  ]
 }
